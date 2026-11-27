@@ -1,0 +1,13 @@
+GROTV - ARCHIVOS PARA GITHUB
+
+1. Extrae este ZIP en una carpeta de Windows.
+2. Entra a tu repositorio GROTV en GitHub.
+3. Abre Add file > Upload files.
+4. Sube el CONTENIDO de esta carpeta (no el ZIP).
+   IMPORTANTE: incluye también la carpeta .github y su contenido.
+5. Pulsa Commit changes.
+6. Abre la pestaña Actions para ver la compilación.
+7. Cuando termine correctamente, abre la ejecución y descarga el artefacto GROTV-APK.
+
+Este paquete contiene el proyecto fuente y el flujo automático para compilarlo.
+Todavía no es un APK instalado; GitHub lo compila al subir estos archivos.
